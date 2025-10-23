@@ -1,0 +1,256 @@
+body {
+ font-family: 'poppinsmedium';
+ font-weight: 800;
+  margin: 0;
+  color: #333;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(60, 158, 232);
+    padding:20px;
+    
+}
+
+.logo{
+    width: 400px;
+    padding: 20px;
+}
+
+
+li{
+    display: inline-block;
+    margin: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    padding:20px
+    
+}
+
+a{
+    color: rgb(60, 158, 232);
+    text-decoration: none; 
+}
+
+a:hover{
+    color: rgb(132, 14, 201);
+    transition: 0.3s all;
+}
+
+/* ======== Container principal ======== */
+.sobre-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 60px 20px;
+    text-align: center;
+    
+    
+}
+
+/* ======== Conteúdo ======== */
+.sobre-conteudo {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    padding: 40px 50px;
+}
+
+/* ======== Títulos ======== */
+h2 {
+    color: rgb(60, 158, 232);
+    margin-bottom: 20px;
+    text-align: center;
+    
+}
+
+
+h2 {
+    font-size: 36px;
+    margin-top: 40px;
+}
+
+/* ======== Parágrafos ======== */
+p {
+    text-align: justify;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.valores-lista {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.valores-lista li {
+    background: #e8f3ff;
+    border-left: 5px solid rgb(60, 158, 232);
+    margin-bottom: 12px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 1.3rem;
+    width: 100%;
+}
+
+.linha {
+  width: 100%; 
+  height: 2px;
+  background-color:rgb(60, 158, 232); 
+  margin: 20px auto 0; 
+  border-radius: 2px;
+}
+
+.galeria-sobre {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.foto-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 250px;
+}
+
+.foto-item img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid rgb(60, 158, 232);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto-item img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.foto-item p {
+    margin-top: 18px;
+    font-size: 23px;
+    color: #333;
+    font-weight: 500;
+    text-align: center;
+    font-style: bold;
+}
+
+footer {
+  margin-top: 100px;
+  background-color: #4fa3e3;
+  color: white;
+  
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 5px;
+}
+
+.footer-links a,
+.footer-social a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+  color: #ffeb3b;
+}
+
+.footer-copy {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+  font-size: 0.9rem;
+}
+
+
+
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body{
+  animation: aparecer 1.2s ease-out;
+}
+
+/* ======== Responsividade ======== */
+@media (max-width: 768px) {
+   header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        width: auto; 
+        text-align: right;
+    }
+
+    li{
+        display: block; 
+        margin: 0 20px;     
+        font-size: 20px;    
+        padding: 20px 0;
+        border-bottom: none;  
+    }
+    
+    .logo {
+        margin-bottom: 20px;
+        max-width: 80%; 
+    }
+
+    .sobre-conteudo {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p, ul li {
+        font-size: 18px;
+    }
+}
+

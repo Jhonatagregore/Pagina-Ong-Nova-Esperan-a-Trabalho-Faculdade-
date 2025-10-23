@@ -1,0 +1,423 @@
+body {
+  font-family: 'poppinsmedium';
+ font-weight: 800;
+  margin: 0;
+  color: #333;
+  color: #333;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    color: rgb(60, 158, 232);
+    padding:20px;
+    
+}
+#title{
+    flex-direction: column;
+    line-height: 10px;
+}
+
+
+.logo{
+    width: 400px;
+    padding: 20px;
+}
+
+
+li{
+    display: inline-block;
+    margin: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    padding:20px
+}
+
+a{
+    color: rgb(60, 158, 232);
+    text-decoration: none; 
+}
+
+a:hover{
+    color: rgb(132, 14, 201);
+    transition: 0.3s all;
+}
+
+.apresentacao-projetos {
+  text-align: center;
+  max-width: 900px;
+  margin: 60px auto 40px;
+  padding: 20px;
+}
+
+.apresentacao-projetos h1 {
+  font-size: 36px;
+  color: rgb(60, 158, 232); ;
+  margin-bottom: 15px;
+}
+
+.apresentacao-projetos p {
+  font-size: 23px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/*aqui começa a edição das informações*/
+
+.projeto {
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+ 
+
+}
+
+.linha {
+  width: 78%; 
+  height: 2px;
+  background-color: rgb(60, 158, 232); 
+  margin: 20px auto 0; 
+  border-radius: 2px;
+}
+
+/* Estilo da imagem */
+.projeto img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+}
+
+/* Estilo do texto */
+.conteudo h2 {
+  margin: 0;
+  color: rgb(60, 158, 232); 
+  font-size: 24px;
+}
+
+.conteudo p {
+  color: #333;
+  font-size: 23px;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.arte {
+  display: flex; 
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.arte img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.esporte {
+  display: flex; 
+  justify-content: center;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.esporte img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.ajudam {
+  display: flex; 
+   flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.ajudam img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.esperanca {
+  display: flex; 
+  justify-content: center;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.esperanca img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.futuro {
+  display: flex; 
+  justify-content: center;
+  flex-direction: row-reverse;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.futuro img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.viva {
+  display: flex; 
+  justify-content: center;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.viva img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.esperanca {
+  display: flex; 
+  justify-content: center;
+  flex-direction: row-reverse;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.esperanca img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.viver {
+  display: flex; 
+  justify-content: center;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.viver img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+.amanha {
+  display: flex; 
+  justify-content: center;
+  flex-direction: row-reverse;
+  align-items: center; 
+  gap: 20px;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo da imagem */
+.amanha img {
+  width: 300px; /* Tamanho da imagem */
+  border-radius: 10px;
+  padding: 40px;
+  margin-top: 30px;
+
+}
+
+/*Aqui vai o rodapé*/
+
+
+footer {
+  margin-top: 100px;
+  background-color: #4fa3e3;
+  color: white;
+  
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 5px;
+}
+
+.footer-links a,
+.footer-social a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+  color: #ffeb3b;
+}
+
+.footer-copy {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+  font-size: 0.9rem;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body{
+  animation: aparecer 1.2s ease-out;
+}
+
+/* Responsividade */
+
+/* ===== CELULARES ===== */
+@media (max-width: 768px) {
+  .projeto,
+  .arte,
+  .esporte,
+  .ajudam,
+  .esperanca,
+  .futuro,
+  .viva,
+  .viver,
+  .amanha {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .projeto img,
+  .arte img,
+  .esporte img,
+  .ajudam img,
+  .esperanca img,
+  .futuro img,
+  .viva img,
+  .viver img,
+  .amanha img {
+    width: 90%;
+    max-width: 300px;
+    padding: 0;
+    margin-top: 10px;
+  }
+
+  .conteudo h2 {
+    font-size: 22px;
+  }
+
+  .conteudo p {
+    font-size: 18px;
+  }
+
+  header {
+    flex-direction: column;
+  }
+
+  nav ul {
+    padding: 0;
+  }
+
+  li {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .linha {
+    width: 90%;
+  }
+}
